@@ -1,1 +1,67 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scientific Calculator</title><link rel="stylesheet" href="style.css"></head><body><main><header><div><small>SCIENCE & MATHEMATICS</small><h1>Scientific Calculator</h1></div><button id="theme">◐ Theme</button></header><section class="display"><small id="status">DEG</small><input id="expression" aria-label="Expression" autocomplete="off" placeholder="0"><output id="result" aria-live="polite">0</output></section><div class="keys" id="keys"></div><section><header><h2>History</h2><button id="clearHistory">Clear</button></header><div id="history">No calculations yet.</div></section></main><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scientific Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <!-- Calculator Header -->
+        <header>
+            <div>
+                <small>SCIENCE & MATHEMATICS</small>
+                <h1>Scientific Calculator</h1>
+            </div>
+
+            <button id="theme">◐ Theme</button>
+        </header>
+
+        <!-- Calculator Display -->
+        <section class="display">
+
+            <small id="status">DEG</small>
+
+            <input
+                id="expression"
+                aria-label="Expression"
+                autocomplete="off"
+                placeholder="0"
+            >
+
+            <output id="result" aria-live="polite">0</output>
+
+        </section>
+
+        <!-- Calculator Buttons -->
+        <div class="keys" id="keys"></div>
+
+        <!-- Calculation History -->
+        <section>
+
+            <header>
+                <h2>History</h2>
+                <button id="clearHistory">Clear</button>
+            </header>
+
+            <div id="history">
+                No calculations yet.
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
